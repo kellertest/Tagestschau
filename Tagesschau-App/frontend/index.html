@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tagesschau AI Transcripts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <div class="logo">
+        <span class="logo-icon">📺</span>
+        <h1>Tagesschau AI</h1>
+      </div>
+      <div class="newsletter-widget">
+        <span>Newsletter abonnieren:</span>
+        <div class="newsletter-form">
+          <input type="email" id="emailInput" placeholder="Ihre Email-Adresse" required>
+          <button id="subscribeBtn">Anmelden</button>
+        </div>
+        <p id="subscribeStatus" class="status-msg"></p>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <h2>Zusammenfassungen & Transkriptionen</h2>
+      <p>KI-generierte Beschreibungen aller neuen Videos der offiziellen Tagesschau-Playlist, verarbeitet mit Gemini 1.5.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loader" class="loader">Videos werden geladen...</div>
+    <div id="videoGrid" class="video-grid"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
